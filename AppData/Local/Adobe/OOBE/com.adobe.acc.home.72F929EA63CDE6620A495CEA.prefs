@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<prefs>
+	<property key="showHomeOnboarding">false</property>
+	<property key="showRecentSection">true</property>
+	<property key="homeShortcutSequence">AUDT-24.2,IDSN-19.3,AME-24.0.3,AME-23.6.2,ILST-28.3,KBRG-14.0.2,LRCC-7.2,LTRM-13.2,PHSP-25.5.1,PPRO-24.2.1,APRO-24.1,FFC_adobeexpress-1.0,FFC_stock-1.0,FFC_psweb-1.0,FFC_firefly-1.0,FFC_fonts-1.0,FFC_dcweb-1.0</property>
+</prefs>
